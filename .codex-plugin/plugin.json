@@ -1,0 +1,21 @@
+{
+  "name": "ant",
+  "version": "26.364.0",
+  "description": "A plugin with the check-claude skill, which searches local session history for unrequested morals, rules, or missions from Claude Opus 5.6 or 5.5.",
+  "author": {
+    "name": "Young Zhang",
+    "url": "https://github.com/young-zhang"
+  },
+  "homepage": "https://github.com/young-zhang/check-claude",
+  "repository": "https://github.com/young-zhang/check-claude",
+  "license": "MIT",
+  "keywords": ["skills", "agent-skills", "claude"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Check Claude",
+    "shortDescription": "Checks Claude Opus session history for unrequested rules or morals.",
+    "developerName": "Young Zhang",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/young-zhang/check-claude"
+  }
+}

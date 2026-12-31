@@ -1,0 +1,20 @@
+{
+  "name": "young-zhang-check-claude",
+  "interface": {
+    "displayName": "Check Claude"
+  },
+  "plugins": [
+    {
+      "name": "ant",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
